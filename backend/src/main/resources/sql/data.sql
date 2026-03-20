@@ -1,0 +1,1 @@
+-- Seed data is inserted by SeedDataInitializer when tables are empty.
